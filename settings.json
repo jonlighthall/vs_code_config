@@ -21,6 +21,7 @@
     // ================================
     // FILES SETTINGS
     // ================================
+    "files.autoSave": "onFocusChange",
     "files.trimTrailingWhitespace": true,
     "files.associations": {
         "*.inc": "fortran",
@@ -62,6 +63,9 @@
     // Fortran Settings
     "fortran.fortls.maxCommentLineLength": 72,
     "fortran.fortls.maxLineLength": 72,
+    "fortran.formatting.findentArgs": [
+        "-r0"
+    ],
     // Makefile Settings
     "makefile.configureOnOpen": true,
     "makefile.compileCommandsPath": ".vscode/compile_commands.json",
@@ -80,5 +84,5 @@
             "serverUrl": "http://localhost:9000",
             "connectionId": "http-localhost-9000"
         }
-    ],
+    ]
 }
