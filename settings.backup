@@ -1,0 +1,336 @@
+{
+    // ================================
+    // SECURITY & TRUST SETTINGS
+    // ================================
+    "security.workspace.trust.untrustedFiles": "open",
+    "security.allowedUNCHosts": [
+        "wsl.localhost"
+    ],
+
+    // ================================
+    // WORKBENCH & UI SETTINGS
+    // ================================
+    "workbench.colorTheme": "Default Light+",
+    "workbench.iconTheme": "vs-minimal",
+    "workbench.editor.enablePreviewFromQuickOpen": true,
+    "workbench.settings.applyToAllProfiles": [
+        "C_Cpp.clang_format_fallbackStyle",
+        "C_Cpp.clang_format_style",
+        "diffEditor.ignoreTrimWhitespace",
+        "makefile.compileCommandsPath",
+        "files.associations",
+        "editor.wordWrap",
+        "workbench.colorCustomizations"
+    ],
+    "workbench.colorCustomizations": {
+        // Campbell color scheme
+        "terminal.background": "#000000",
+        "terminal.foreground": "#cccccc",
+        "terminalCursor.foreground": "#81D8D0",
+        "terminal.ansiBlack": "#000000",
+        "terminal.ansiRed": "#c50f1f",
+        "terminal.ansiGreen": "#13a10e",
+        "terminal.ansiYellow": "#c19c00",
+        "terminal.ansiBlue": "#0037da",
+        "terminal.ansiMagenta": "#881798",
+        "terminal.ansiCyan": "#3a96dd",
+        "terminal.ansiWhite": "#e5e5e5",
+        "terminal.ansiBrightBlack": "#767676",
+        "terminal.ansiBrightRed": "#e74856",
+        "terminal.ansiBrightGreen": "#16c60c",
+        "terminal.ansiBrightYellow": "#f9f1a5",
+        "terminal.ansiBrightBlue": "#3b78ff",
+        "terminal.ansiBrightMagenta": "#b4009e",
+        "terminal.ansiBrightCyan": "#61d6d6",
+        "terminal.ansiBrightWhite": "#f2f2f2"
+    },
+
+    // ================================
+    // EDITOR SETTINGS
+    // ================================
+    "editor.detectIndentation": false,
+    "editor.formatOnSave": true,
+    "editor.renderWhitespace": "boundary",
+    "editor.rulers": [
+        72
+    ],
+    "editor.tabSize": 3,
+
+    // ================================
+    // FILES & EXPLORER SETTINGS
+    // ================================
+    "files.autoSave": "onFocusChange",
+    "files.trimFinalNewlines": true,
+    "files.trimTrailingWhitespace": true,
+    "files.associations": {
+        "*.inc": "fortran",
+        "*.cmn": "fortran"
+    },
+    "explorer.confirmDelete": false,
+    "explorer.confirmDragAndDrop": false,
+
+    // ================================
+    // TERMINAL SETTINGS
+    // ================================
+    //"terminal.integrated.defaultProfile.windows": "Ubuntu-18.04 (WSL)",
+    "terminal.integrated.fontFamily": "Cascadia Mono",
+    "terminal.integrated.fontSize": 14,
+    "terminal.integrated.fontWeight": "600",
+    "terminal.integrated.lineHeight": 1.2,
+    "terminal.integrated.cursorBlinking": true,
+    "terminal.integrated.commandsToSkipShell": [
+        "matlab.interrupt"
+    ],
+
+    // ================================
+    // DIFF EDITOR SETTINGS
+    // ================================
+    "diffEditor.ignoreTrimWhitespace": false,
+    "diffEditor.experimental.showMoves": true,
+    "diffEditor.hideUnchangedRegions.enabled": true,
+
+    // ================================
+    // GIT & SOURCE CONTROL SETTINGS
+    // ================================
+    "git.autofetch": true,
+    "git.closeDiffOnOperation": true,
+    "git.confirmSync": false,
+    "git.defaultBranchName": "master",
+    "git.fetchOnPull": true,
+    "git.openRepositoryInParentFolders": "always",
+    "git.pullBeforeCheckout": true,
+    "gitlens.blame.ignoreWhitespace": true,
+
+    // ================================
+    // LANGUAGE-SPECIFIC SETTINGS
+    // ================================
+
+    // C/C++ Settings
+    "C_Cpp.clang_format_fallbackStyle": "Google",
+    "C_Cpp.clang_format_style": "Google",
+    "C_Cpp.vcFormat.newLine.beforeOpenBrace.block": "sameLine",
+    "C_Cpp.vcFormat.newLine.beforeOpenBrace.function": "sameLine",
+    "C_Cpp.vcFormat.newLine.closeBraceSameLine.emptyFunction": true,
+    "C_Cpp.vcFormat.newLine.closeBraceSameLine.emptyType": true,
+
+    // PowerShell Settings
+    "powershell.promptToUpdatePowerShell": false,
+    "powershell.codeFormatting.trimWhitespaceAroundPipe": true,
+    "powershell.codeFormatting.whitespaceBetweenParameters": true,
+
+    // Fortran Settings
+    "fortran.fortls.notifyInit": true,
+    "fortran.fortls.maxCommentLineLength": 72,
+    "fortran.fortls.maxLineLength": 72,
+
+    // Makefile Settings
+    "makefile.configureOnOpen": true,
+    "makefile.compileCommandsPath": ".vscode/compile_commands.json",
+    "makefile.configurations": [
+
+    ],
+
+    // Markdown Settings
+    "markdown.validate.enabled": true,
+    "[markdown]": {
+        "editor.defaultFormatter": "yzhang.markdown-all-in-one"
+    },
+
+    // Shell/Bash Settings
+    "[shellscript]": {
+        "editor.defaultFormatter": "shakram02.bash-beautify"
+    },
+
+    // Python Settings
+    "[python]": {
+        "diffEditor.ignoreTrimWhitespace": true
+    },
+
+    // JSON Settings
+    "json.format.enable": false,
+
+    // ================================
+    // EXTENSIONS SETTINGS
+    // ================================
+
+    // Arduino Settings
+    "arduino.useArduinoCli": true,
+    "arduino.additionalUrls": [
+        "https://arduino.esp8266.com/stable/package_esp8266com_index.json"
+    ],
+    "arduino.enableUSBDetection": true,
+    "arduino.path": "C:\\Users\\jonli\\AppData\\Local\\Programs\\Arduino IDE",
+
+    // Code Spell Checker Settings
+    "cSpell.diagnosticLevel": "Hint",
+    "cSpell.userWords": [
+        "Lighthall"
+    ],
+
+    // GitHub Copilot Settings
+    "github.copilot.nextEditSuggestions.enabled": true,
+
+    // Rewrap Settings
+    "rewrap.wrappingColumn": 80,
+    "rewrap.autoWrap.enabled": true,
+    "rewrap.wholeComment": false,
+
+    // Shell Format Settings
+    "shellformat.effectLanguages": [
+        "shellscript",
+        "dockerfile",
+        "dotenv",
+        "hosts",
+        "jvmoptions",
+        "ignore",
+        "gitignore",
+        "properties",
+        "spring-boot-properties",
+        "azcli",
+        "bats",
+        "batch"
+    ],
+    "shellformat.useEditorConfig": true,
+    "shellformat.flag": "",
+
+    // SonarLint Settings
+    "sonarlint.connectedMode.connections.sonarcloud": [
+        {
+            "organizationKey": "jonlighthall",
+            "connectionId": "jonlighthall",
+            "region": "EU"
+        }
+    ],
+    "sonarlint.connectedMode.connections.sonarqube": [
+
+        {
+            "serverUrl": "http://localhost:9000",
+            "connectionId": "http-localhost-9000"
+        }
+    ],
+
+    // ================================
+    // REMOTE & SSH SETTINGS
+    // ================================
+    "remote.WSL.debug": true,
+    "remote.SSH.remotePlatform": {
+        "helmholtz.nrlssc.navy.mil": "linux",
+        "sonic.nrlssc.navy.mil": "linux",
+        "caustic.nrlssc.navy.mil": "linux"
+    },
+
+    // ================================
+    // CHAT & AI SETTINGS
+    // ================================
+    "chat.mcp.autostart": "newAndOutdated",
+    "chat.agent.maxRequests": 250,
+    "chat.tools.terminal.autoApprove": {
+
+        "cd": true,
+        "echo": true,
+        "ls": true,
+        "pwd": true,
+        "cat": true,
+        "head": true,
+        "tail": true,
+        "findstr": true,
+        "wc": true,
+        "tr": true,
+        "cut": true,
+        "cmp": true,
+        "which": true,
+        "basename": true,
+        "dirname": true,
+        "realpath": true,
+        "readlink": true,
+        "stat": true,
+        "file": true,
+        "du": true,
+        "df": true,
+        "sleep": true,
+        "git status": true,
+        "git log": true,
+        "git show": true,
+        "git diff": true,
+        "Get-ChildItem": true,
+        "Get-Content": true,
+        "Get-Date": true,
+        "Get-Random": true,
+        "Get-Location": true,
+        "Write-Host": true,
+        "Write-Output": true,
+        "Split-Path": true,
+        "Join-Path": true,
+        "Start-Sleep": true,
+        "Where-Object": true,
+        "/^Select-[a-z0-9]/i": true,
+        "/^Measure-[a-z0-9]/i": true,
+        "/^Compare-[a-z0-9]/i": true,
+        "/^Format-[a-z0-9]/i": true,
+        "/^Sort-[a-z0-9]/i": true,
+        "column": true,
+        "/^column\\b.*-c\\s+[0-9]{4,}/": false,
+        "date": true,
+        "/^date\\b.*(-s|--set)\\b/": false,
+        "find": true,
+        "/^find\\b.*-(delete|exec|execdir|fprint|fprintf|fls|ok|okdir)\\b/": false,
+        "grep": true,
+        "/^grep\\b.*-(f|P)\\b/": false,
+        "sort": true,
+        "/^sort\\b.*-(o|S)\\b/": false,
+        "tree": true,
+        "/^tree\\b.*-o\\b/": false,
+        "/\\(.+\\)/": {
+            "approve": false,
+            "matchCommandLine": true
+        },
+        "/\\{.+\\}/": {
+            "approve": false,
+            "matchCommandLine": true
+        },
+        "/`.+`/": {
+            "approve": false,
+            "matchCommandLine": true
+        },
+        "rm": false,
+        "rmdir": false,
+        "del": false,
+        "Remove-Item": false,
+        "ri": false,
+        "rd": false,
+        "erase": false,
+        "dd": false,
+        "kill": false,
+        "ps": false,
+        "top": false,
+        "Stop-Process": false,
+        "spps": false,
+        "taskkill": false,
+        "taskkill.exe": false,
+        "curl": false,
+        "wget": false,
+        "Invoke-RestMethod": false,
+        "Invoke-WebRequest": false,
+        "irm": false,
+        "iwr": false,
+        "chmod": false,
+        "chown": false,
+        "Set-ItemProperty": false,
+        "sp": false,
+        "Set-Acl": false,
+        "jq": false,
+        "xargs": false,
+        "eval": false,
+        "Invoke-Expression": false,
+        "iex": false
+    },
+
+    // ================================
+    // MISCELLANEOUS SETTINGS
+    // ================================
+    "update.showReleaseNotes": false,
+    "settingsSync.ignoredSettings": [
+        "-sonarlint.pathToNodeExecutable"
+    ]
+
+}

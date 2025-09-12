@@ -1,0 +1,84 @@
+{
+    // ================================
+    // WORKBENCH & UI SETTINGS
+    // ================================
+    "workbench.colorTheme": "Default Light+",
+    "workbench.iconTheme": "vs-minimal",
+    "workbench.settings.applyToAllProfiles": [
+        "C_Cpp.clang_format_fallbackStyle",
+        "C_Cpp.clang_format_style",
+        "diffEditor.ignoreTrimWhitespace",
+    ],
+    // ================================
+    // EDITOR SETTINGS
+    // ================================
+    "editor.formatOnSave": true,
+    "editor.renderWhitespace": "boundary",
+    "editor.rulers": [
+        72
+    ],
+    "editor.tabSize": 3,
+    // ================================
+    // FILES SETTINGS
+    // ================================
+    "files.trimTrailingWhitespace": true,
+    "files.associations": {
+        "*.inc": "fortran",
+        "*.cmn": "fortran"
+    },
+    // ================================
+    // TERMINAL SETTINGS
+    // ================================
+    "terminal.integrated.fontFamily": "Cascadia Mono",
+    "terminal.integrated.fontSize": 14,
+    "terminal.integrated.fontWeight": "600",
+    "terminal.integrated.lineHeight": 1.2,
+    "terminal.integrated.cursorBlinking": true,
+    // ================================
+    // DIFF EDITOR SETTINGS
+    // ================================
+    "diffEditor.ignoreTrimWhitespace": true,
+    "diffEditor.experimental.showMoves": true,
+    // ================================
+    // GIT & SOURCE CONTROL SETTINGS
+    // ================================
+    "git.autofetch": true,
+    "git.closeDiffOnOperation": true,
+    "git.confirmSync": false,
+    "git.defaultBranchName": "master",
+    "git.fetchOnPull": true,
+    "git.openRepositoryInParentFolders": "always",
+    "git.pullBeforeCheckout": true,
+    // ================================
+    // LANGUAGE-SPECIFIC SETTINGS
+    // ================================
+    // C/C++ Settings
+    "C_Cpp.clang_format_fallbackStyle": "Google",
+    "C_Cpp.clang_format_style": "Google",
+    "C_Cpp.vcFormat.newLine.beforeOpenBrace.block": "sameLine",
+    "C_Cpp.vcFormat.newLine.beforeOpenBrace.function": "sameLine",
+    "C_Cpp.vcFormat.newLine.closeBraceSameLine.emptyFunction": true,
+    "C_Cpp.vcFormat.newLine.closeBraceSameLine.emptyType": true,
+    // Fortran Settings
+    "fortran.fortls.maxCommentLineLength": 72,
+    "fortran.fortls.maxLineLength": 72,
+    // Makefile Settings
+    "makefile.configureOnOpen": true,
+    "makefile.compileCommandsPath": ".vscode/compile_commands.json",
+    // ================================
+    // EXTENSIONS SETTINGS
+    // ================================
+    // SonarLint Settings
+    "sonarlint.connectedMode.connections.sonarcloud": [
+        {
+            "organizationKey": "jonlighthall",
+            "connectionId": "jonlighthall",
+        }
+    ],
+    "sonarlint.connectedMode.connections.sonarqube": [
+        {
+            "serverUrl": "http://localhost:9000",
+            "connectionId": "http-localhost-9000"
+        }
+    ],
+}
