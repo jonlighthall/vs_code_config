@@ -1,0 +1,18 @@
+// Place your key bindings in this file to override the defaults
+[
+    {
+        "key": "ctrl+i",
+        "command": "-markdown.extension.editing.toggleItalic",
+        "when": "editorTextFocus && !editorReadonly && editorLangId =~ /^markdown$|^rmd$|^quarto$/"
+    },
+    {
+        "key": "f9",
+        "command": "matlab.runSelection",
+        "when": "editorHasSelection && editorTextFocus && !editorHasMultipleSelections && !findInputFocussed && !matlab.isDebugging && !replaceInputFocussed && editorLangId == 'matlab'"
+    },
+    {
+        "key": "shift+enter",
+        "command": "-matlab.runSelection",
+        "when": "editorHasSelection && editorTextFocus && !editorHasMultipleSelections && !findInputFocussed && !matlab.isDebugging && !replaceInputFocussed && editorLangId == 'matlab'"
+    }
+]
