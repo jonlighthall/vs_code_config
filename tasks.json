@@ -32,7 +32,38 @@
                 }
             },
             "problemMatcher": [],
-            "detail": "Format Fortran code using break-and-normalize.ps1 script"
+            "detail": "Format Fortran code using break-and-normalize.ps1 script (cross-platform)"
+        },
+        {
+            "label": "Break Fortran Lines Only (Global)",
+            "type": "shell",
+            "command": "C:/Program Files/PowerShell/7/pwsh.exe",
+            "args": [
+                "-File",
+                "C:/Users/jlighthall/Documents/home/ubuntu/repos/powershell/break-fortran-lines.ps1",
+                "-InputFile",
+                "${file}"
+            ],
+            "group": "build",
+            "presentation": {
+                "echo": true,
+                "reveal": "always",
+                "focus": false,
+                "panel": "shared",
+                "showReuseMessage": true,
+                "clear": false
+            },
+            "options": {
+                "cwd": "${workspaceFolder}",
+                "shell": {
+                    "executable": "cmd.exe",
+                    "args": [
+                        "/c"
+                    ]
+                }
+            },
+            "problemMatcher": [],
+            "detail": "Break long Fortran lines using break-fortran-lines.ps1 script (cross-platform)"
         }
     ]
 }
