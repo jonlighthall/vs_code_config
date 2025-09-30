@@ -38,8 +38,53 @@
     "editor.formatOnSave": true,
     "editor.renderWhitespace": "boundary",
     "editor.rulers": [
-        72
+        80
     ],
+    "[FortranFixedForm]": {
+        "editor.rulers": [
+            72
+        ]
+    },
+    "[fortran]": {
+        "editor.rulers": [
+            72
+        ]
+    },
+    "[fortran-modern]": {
+        "editor.rulers": [
+            72
+        ]
+    },
+    "[FortranFreeForm]": {
+        "editor.rulers": [
+            72
+        ]
+    },
+    "[fortran_fixed-form]": {
+        "editor.rulers": [
+            72
+        ]
+    },
+    "[fortran_free-form]": {
+        "editor.rulers": [
+            72
+        ]
+    },
+    "[*.f]": {
+        "editor.rulers": [
+            72
+        ]
+    },
+    "[*.f90]": {
+        "editor.rulers": [
+            72
+        ]
+    },
+    "[*.for]": {
+        "editor.rulers": [
+            72
+        ]
+    },
     "editor.tabSize": 3,
     // ================================
     // FILES SETTINGS
@@ -47,13 +92,15 @@
     "files.autoSave": "onFocusChange",
     "files.trimTrailingWhitespace": true,
     "files.associations": {
-        "*.inc": "fortran",
-        "*.cmn": "fortran"
+        "*.inc": "FortranFixedForm",
+        "*.cmn": "FortranFixedForm",
+        "*.f": "FortranFixedForm",
+        "*.f90": "FortranFreeForm",
+        "*.for": "fortran"
     },
     // ================================
     // TERMINAL SETTINGS
     // ================================
-    "terminal.integrated.defaultProfile.windows": "Ubuntu-18.04 (WSL)",
     "terminal.integrated.fontFamily": "Cascadia Mono",
     "terminal.integrated.fontSize": 14,
     "terminal.integrated.fontWeight": "600",
@@ -88,7 +135,7 @@
     "fortran.fortls.maxCommentLineLength": 72,
     "fortran.fortls.maxLineLength": 72,
     "fortran.formatting.findentArgs": [
-        "-r0"
+        "-r0",
     ],
     // Makefile Settings
     "makefile.configureOnOpen": true,
@@ -96,11 +143,12 @@
     // ================================
     // EXTENSIONS SETTINGS
     // ================================
+    "extensions.verifySignature": true,
     // SonarLint Settings
     "sonarlint.connectedMode.connections.sonarcloud": [
         {
             "organizationKey": "jonlighthall",
-            "connectionId": "jonlighthall",
+            "connectionId": "jonlighthall"
         }
     ],
     "sonarlint.connectedMode.connections.sonarqube": [
@@ -109,9 +157,53 @@
             "connectionId": "http-localhost-9000"
         }
     ],
-    "chat.agent.maxRequests": 999,
-    "github.copilot.nextEditSuggestions.enabled": true,
-    "[cpp]": {
-        "editor.defaultFormatter": "ms-vscode.cpptools"
-    }
+    "chat.agent.maxRequests": 250,
+    "terminal.integrated.commandsToSkipShell": [
+        "matlab.interrupt"
+    ],
+    "cSpell.userWords": [
+        "Lighthall"
+    ],
+    "security.allowedUNCHosts": [
+        "wsl.localhost"
+    ],
+    "chat.tools.terminal.autoApprove": {
+        "wsl -d Ubuntu-18.04 -- nslookup github.com": {
+            "approve": true,
+            "matchCommandLine": true
+        },
+        "wsl --list --verbose": {
+            "approve": true,
+            "matchCommandLine": true
+        },
+        "wsl --version": {
+            "approve": true,
+            "matchCommandLine": true
+        },
+        "wsl --status": {
+            "approve": true,
+            "matchCommandLine": true
+        },
+        "wsl --distribution Ubuntu-18.04": {
+            "approve": true,
+            "matchCommandLine": true
+        },
+        "wsl.exe --list --verbose": {
+            "approve": true,
+            "matchCommandLine": true
+        },
+        "wsl.exe --distribution Ubuntu-18.04 --exec uname -a": {
+            "approve": true,
+            "matchCommandLine": true
+        },
+        "wsl.exe --distribution Ubuntu-18.04 --exec echo \"WSL restarted cleanly\"": {
+            "approve": true,
+            "matchCommandLine": true
+        },
+        "wsl.exe --version": {
+            "approve": true,
+            "matchCommandLine": true
+        }
+    },
+    "github.copilot.nextEditSuggestions.enabled": true
 }
