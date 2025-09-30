@@ -63,5 +63,11 @@
             "text": "\u0005"
         },
         "when": "terminalFocus"
+    },
+    // Break Fortran Lines task binding
+    {
+        "key": "alt+q",
+        "command": "workbench.action.tasks.runTask",
+        "args": "Break Fortran Lines Only (Global)"
     }
 ]
