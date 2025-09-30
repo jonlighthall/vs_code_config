@@ -14,5 +14,54 @@
         "key": "shift+enter",
         "command": "-matlab.runSelection",
         "when": "editorHasSelection && editorTextFocus && !editorHasMultipleSelections && !findInputFocussed && !matlab.isDebugging && !replaceInputFocussed && editorLangId == 'matlab'"
+    },
+    // Emacs-like terminal keybindings
+    {
+        "key": "ctrl+k",
+        "command": "workbench.action.terminal.sendSequence",
+        "args": {
+            "text": "\u000b"
+        },
+        "when": "terminalFocus"
+    },
+    {
+        "key": "ctrl+u",
+        "command": "workbench.action.terminal.sendSequence",
+        "args": {
+            "text": "\u0015"
+        },
+        "when": "terminalFocus"
+    },
+    {
+        "key": "ctrl+w",
+        "command": "workbench.action.terminal.sendSequence",
+        "args": {
+            "text": "\u0017"
+        },
+        "when": "terminalFocus"
+    },
+    {
+        "key": "ctrl+y",
+        "command": "workbench.action.terminal.sendSequence",
+        "args": {
+            "text": "\u0019"
+        },
+        "when": "terminalFocus"
+    },
+    {
+        "key": "ctrl+a",
+        "command": "workbench.action.terminal.sendSequence",
+        "args": {
+            "text": "\u0001"
+        },
+        "when": "terminalFocus"
+    },
+    {
+        "key": "ctrl+e",
+        "command": "workbench.action.terminal.sendSequence",
+        "args": {
+            "text": "\u0005"
+        },
+        "when": "terminalFocus"
     }
 ]
