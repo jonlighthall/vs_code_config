@@ -68,6 +68,6 @@
     {
         "key": "alt+q",
         "command": "workbench.action.tasks.runTask",
-        "args": "Break Fortran Lines Only (Global)"
+        "args": "Break Fortran Lines Only"
     }
 ]
