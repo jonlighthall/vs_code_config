@@ -2,7 +2,7 @@
     // ================================
     // WORKBENCH & UI SETTINGS
     // ================================
-    "workbench.colorTheme": "Default Light+",
+    "workbench.colorTheme": "Light+",
     "workbench.iconTheme": "vs-minimal",
     "workbench.settings.applyToAllProfiles": [
         "C_Cpp.clang_format_fallbackStyle",
@@ -42,22 +42,44 @@
     ],
     "[FortranFixedForm]": {
         "editor.rulers": [
+            6,
             72
+        ],
+        "editor.formatOnSave": false,
+        "editor.tabSize": 6,
+        "editor.insertSpaces": true,
+        "fortran.formatting.findentArgs": [
+            "--fix-format",
+            "-r0"
         ]
     },
     "[fortran]": {
         "editor.rulers": [
-            72
+            5,
+            6,
+            72,
+            80
         ]
     },
     "[fortran-modern]": {
         "editor.rulers": [
-            72
+            80
         ]
     },
     "[FortranFreeForm]": {
         "editor.rulers": [
-            72
+            72,
+            80
+        ],
+        "editor.formatOnSave": false,
+        "editor.tabSize": 3,
+        "editor.insertSpaces": true,
+        "fortran.formatting.findentArgs": [
+            "--free-format",
+            "-r0",
+            "--max_line_length",
+            "80",
+            "-ffree-line-length-none"
         ]
     },
     "[fortran_fixed-form]": {
@@ -67,7 +89,7 @@
     },
     "[fortran_free-form]": {
         "editor.rulers": [
-            72
+            80
         ]
     },
     "[*.f]": {
@@ -96,7 +118,7 @@
         "*.cmn": "FortranFixedForm",
         "*.f": "FortranFixedForm",
         "*.f90": "FortranFreeForm",
-        "*.for": "fortran"
+        "*.for": "FortranFixedForm"
     },
     // ================================
     // TERMINAL SETTINGS
